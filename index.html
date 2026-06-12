@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Sadu Venkata Naga Sai Aakash - Computer Science & Engineering student, researcher, and web developer. Explore projects, research publications, and technical skills.">
+    <title>Sadu Venkata Naga Sai Aakash | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Canvas for Particle System -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glowing Background Orbs -->
+    <div class="glow-orb orb-1" id="bg-orb-1"></div>
+    <div class="glow-orb orb-2" id="bg-orb-2"></div>
+    <div class="glow-orb orb-3" id="bg-orb-3"></div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="navbar-header">
+        <div class="container header-container">
+            <a href="#hero" class="logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>Aakash<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="navigation-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+                    <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+                    <li><a href="#research" class="nav-link" id="nav-research">Research</a></li>
+                    <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+                    <li><a href="#contact" class="nav-link nav-btn" id="nav-contact">Connect</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-toggle" id="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content scroll-reveal">
+                    <div class="badge" id="hero-badge">Available for Opportunities</div>
+                    <h1 class="hero-title" id="main-title">
+                        Hi, I'm <span class="gradient-text">Sadu Venkata Naga Sai Aakash</span>
+                    </h1>
+                    <h2 class="hero-subtitle" id="typing-text-container">
+                        I specialize in Computer Science & Engineering
+                   </h2>
+                    <p class="hero-description" id="hero-lead">
+                        Building responsive web architectures, designing IoT ecosystems, and developing adaptive machine learning ensembles.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">
+                            <span>Get in touch</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual scroll-reveal delay-1">
+    <div class="profile-image-container">
+        <img src="assets/profile.jpeg"
+             alt="Sadu Venkata Naga Sai Aakash"
+             class="profile-image">
+    </div>
+</div>
+            
+            <div class="scroll-indicator" id="hero-scroll-indicator">
+                <a href="#about" aria-label="Scroll Down to About Section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About/Objective Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tagline">Background</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card glass scroll-reveal" id="about-card-objective">
+                        <div class="card-icon">
+                            <i data-lucide="target"></i>
+                        </div>
+                        <h3>Professional Objective</h3>
+                        <p class="objective-text">
+                            "Seeking an opportunity to apply my academic knowledge and technical skills to solve real-world problems while contributing to organizational growth."
+                        </p>
+                        <p class="about-p">
+                            As a Computer Science & Engineering student at Dayananda Sagar University, I bridge theoretical foundations with functional, real-world deployments. Whether architecting interactive web applications, writing firmware for connected hardware systems, or co-authoring publications on deep neural networks, I approach challenges with a system-level mindset and design-driven focus.
+                        </p>
+                    </div>
+                    
+                    <div class="about-stats scroll-reveal delay-1" id="about-card-metrics">
+                        <div class="stat-item glass">
+                            <span class="stat-number">8.71</span>
+                            <span class="stat-label">CGPA (DSU)</span>
+                        </div>
+                        <div class="stat-item glass">
+                            <span class="stat-number">1+</span>
+                            <span class="stat-label">Research Paper</span>
+                        </div>
+                        <div class="stat-item glass">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Core Techs</span>
+                        </div>
+                        <div class="stat-item glass">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Major Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+             
+
+        <!-- Projects Showcase Section -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tagline">Portfolio</span>
+                    <h2 class="section-title">Selected Projects</h2>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass scroll-reveal" id="project-card-ecommerce">
+                        <div class="project-image-container">
+                            <img src="assets/ecommerce.png" alt="E-Commerce Interface Mockup" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com/saduaakash" target="_blank" rel="noopener" class="project-btn" id="project-git-ecommerce" aria-label="View E-commerce Project Source Code on GitHub">
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Web Development</span>
+                            </div>
+                            <h3 class="project-title">E-Commerce Website</h3>
+                            <p class="project-description">
+                                Designed and developed a fully responsive retail storefront. Features include a dynamic product listing, user interactive shopping cart utility, responsive layout scaling, and optimized UI transitions.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass scroll-reveal delay-1" id="project-card-iot">
+                        <div class="project-image-container">
+                            <img src="assets/leaf_disease.png" alt="Leaf Disease scanner mockup with OLED and ESP32" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com/saduaakash" target="_blank" rel="noopener" class="project-btn" id="project-git-iot" aria-label="View Leaf Disease Detection Project Source Code on GitHub">
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">IoT & Image Processing</span>
+                            </div>
+                            <h3 class="project-title">IoT-Based Leaf Disease Detection</h3>
+                            <p class="project-description">
+                                Built an intelligent agri-tech scanner using ESP32-CAM and OLED display. Captures crop leaf states, processes image inputs to diagnose sickness, and streams real-time status alerts for smart farming.
+                            </p>
+                            <div class="project-tech">
+                                <span>ESP32-CAM</span>
+                                <span>IoT</span>
+                                <span>Image Processing</span>
+                                <span>OLED Display</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Publication Section -->
+        <section id="research" class="section-padding">
+    <div class="container">
+
+        <span class="section-tagline">Research Publication</span>
+
+        <h2 class="section-title">
+            Research Work
+        </h2>
+
+        <div class="research-card glass">
+
+            <div class="research-badge">
+                <i class="fas fa-award"></i>
+                International Conference Presentation
+            </div>
+
+            <h3 class="research-paper-title">
+                Time-Window Based Adaptive Deep Learning Ensemble for Robust Spam Detection
+            </h3>
+
+            <p class="research-authors">
+                <span class="active">
+                    Sadu Venkata Naga Sai Aakash
+                </span>
+            </p>
+
+            <div class="research-affiliation">
+                <i class="fas fa-university"></i>
+                Dayananda Sagar University
+            </div>
+
+            <div class="research-abstract">
+                Presented a research paper titled
+                <strong>
+                    "Time-Window Based Adaptive Deep Learning Ensemble for Robust Spam Detection"
+                </strong>
+                at the Third International Conference on Networking and Communications
+                (ICNWC 2026) organized by SRM Institute of Science and Technology in
+                association with IEEE Madras Section.
+            </div>
+
+            <div class="research-footer">
+
+                <div class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    published
+                </div>
+
+                <a href="assets/certificate.jpeg"
+                   target="_blank"
+                   class="btn btn-primary">
+
+                    <i class="fas fa-certificate"></i>
+                    View Certificate
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- skills  -->
+        <section class="skills-section section-padding" id="skills">
+    <div class="container">
+
+        <div class="section-header scroll-reveal">
+            <span class="section-tagline">Capabilities</span>
+            <h2 class="section-title">Technical Skillset</h2>
+        </div>
+
+        <div class="skills-tags">
+
+            <div class="skill-tag">C</div>
+            <div class="skill-tag">Java</div>
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">HTML</div>
+            <div class="skill-tag">CSS</div>
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">Node.js</div>
+            <div class="skill-tag">MySQL</div>
+            <div class="skill-tag">DBMS</div>
+            <div class="skill-tag">DSA</div>
+            <div class="skill-tag">Git</div>
+            <div class="skill-tag">GitHub</div>
+            <div class="skill-tag">Machine Learning</div>
+            <div class="skill-tag">IoT</div>
+            <div class="skill-tag">Problem Solving</div>
+
+        </div>
+
+    </div>
+</section>
+
+        <!-- Education Timeline Section -->
+        <section class="education-section section-padding" id="education">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tagline">My Journey</span>
+                    <h2 class="section-title">Academic Timeline</h2>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- DSU -->
+                    <div class="timeline-item scroll-reveal" id="edu-dsu">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 - 2028</div>
+                        <div class="timeline-content glass">
+                            <div class="edu-header">
+                                <h3>Dayananda Sagar University</h3>
+                                <span class="edu-badge">B.Tech</span>
+                            </div>
+                            <h4 class="edu-sub">Computer Science and Engineering</h4>
+                            <div class="timeline-score">
+                                <i data-lucide="trending-up"></i>
+                                <span>CGPA: 8.71 (Till 4th Semester)</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Specialized in core computer science curriculum: Data Structures & Algorithms, Database Management Systems, software architecture, and artificial intelligence.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Narayana -->
+                    <div class="timeline-item scroll-reveal delay-1" id="edu-narayana">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - 2024</div>
+                        <div class="timeline-content glass">
+                            <div class="edu-header">
+                                <h3>Narayana Junior College</h3>
+                                <span class="edu-badge">Intermediate</span>
+                            </div>
+                            <h4 class="edu-sub">MPC (Maths, Physics, Chemistry)</h4>
+                            <div class="timeline-score">
+                                <i data-lucide="award"></i>
+                                <span>GPA: 8.64 (CGPA)</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Strong foundation in mathematics, physics, and computational logic. Participating in physics and science olympiads.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- B.R. High School -->
+                    <div class="timeline-item scroll-reveal delay-2" id="edu-brschool">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2021 - 2022</div>
+                        <div class="timeline-content glass">
+                            <div class="edu-header">
+                                <h3>B.R. High School</h3>
+                                <span class="edu-badge">SSC</span>
+                            </div>
+                            <h4 class="edu-sub">Secondary School Certificate</h4>
+                            <div class="timeline-score">
+                                <i data-lucide="check-circle-2"></i>
+                                <span>GPA: 7.4 (CGPA)</span>
+                            </div>
+                            <p class="timeline-desc">
+                                General primary science and mathematical education. Initiated first programming projects in block languages and basic scripting languages.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Connect Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tagline">Communication</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-card glass scroll-reveal" id="contact-info-panel">
+                        <h3>Connect With Me</h3>
+                        <p class="contact-intro">
+                            Have an interesting project, opportunity, or research collaboration idea? Feel free to reach out via email, phone, or professional networks.
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <!-- Email -->
+                            <div class="contact-method-item" id="method-email">
+                                <div class="icon-box">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-title">Email</span>
+                                    <span class="method-value" id="email-text">akashsadhu967@gmail.com</span>
+                                </div>
+                                <button class="copy-btn" id="copy-email-btn" data-copy="akashsadhu967@gmail.com" aria-label="Copy Email to Clipboard">
+                                    <i data-lucide="copy" class="copy-icon"></i>
+                                    <i data-lucide="check" class="check-icon hidden"></i>
+                                </button>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="contact-method-item" id="method-phone">
+                                <div class="icon-box">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-title">Phone</span>
+                                    <span class="method-value" id="phone-text">+91 8008859919</span>
+                                </div>
+                                <button class="copy-btn" id="copy-phone-btn" data-copy="+91 8008859919" aria-label="Copy Phone Number to Clipboard">
+                                    <i data-lucide="copy" class="copy-icon"></i>
+                                    <i data-lucide="check" class="check-icon hidden"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-links-grid scroll-reveal delay-1" id="contact-socials-panel">
+                        <a href="https://linkedin.com/in/aakash-sadu-28385a35a" target="_blank" rel="noopener" class="social-link-card glass" id="link-linkedin">
+                            <i data-lucide="linkedin" class="social-icon"></i>
+                            <span class="social-name">LinkedIn</span>
+                            <span class="social-handle">aakash-sadu-28385a35a</span>
+                            <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                        </a>
+
+                        <a href="https://github.com/saduaakash" target="_blank" rel="noopener" class="social-link-card glass" id="link-github">
+                            <i data-lucide="github" class="social-icon"></i>
+                            <span class="social-name">GitHub</span>
+                            <span class="social-handle">saduaakash</span>
+                            <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Sadu Venkata Naga Sai Aakash. All rights reserved.</p>
+            <p class="footer-design">Designed & Built with CSS & JS Animations</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
